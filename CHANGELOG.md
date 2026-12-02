@@ -155,3 +155,7 @@
 ## 1.8.3 (2026-11-03)
 
 - **Party target** (繁中 party123) under PvP: Arena target for your own side. Casts at party1/2/3 without switching targets, *All* makes the three macros at once, and a dropdown on the spell row picks external, dispel or heal for the suggestions. 24 built-ins now.
+
+## 1.8.4 (2026-12-02)
+
+- **Game version 12.1.7.** The addon is marked for the 12.1.7 client, so it no longer shows as out of date.
